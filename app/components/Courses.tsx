@@ -21,6 +21,6 @@ export default function Courses() {
       <h3>{course.title}</h3><p>{course.description}</p>
       <div className="course-card-bottom"><div className="course-price">{course.price} <span>₽</span></div><a className="text-link" href={`https://stepik.org/a/${course.id}`} target="_blank" rel="noopener noreferrer" aria-label={`Подробнее на Stepik: ${course.title}`}>О курсе <Icon name="arrow"/></a></div>
     </article>)}</div>
-    <p className="courses-note">Программа, актуальная стоимость и приобретение каждого курса — на Stepik.</p>
+    <p className="courses-note">На все курсы доступна рассрочка. Условия рассрочки обсудим лично во ВКонтакте. Программа, актуальная стоимость и приобретение каждого курса — на Stepik.</p>
   </section>;
 }

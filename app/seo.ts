@@ -27,6 +27,7 @@ const pageId = `${SITE_URL}/#webpage`;
 const services = [
   { name: 'Консультация по писательству', price: 2500, anchor: 'consultation' },
   { name: 'Наставничество для авторов', price: 35000, anchor: 'mentorship' },
+  { name: 'Индивидуальное наставничество — месяц', price: 55000, anchor: 'mentorship' },
   { name: 'Бизнес-книга с вашей идеей', price: 25000, anchor: 'books' },
   { name: 'Бизнес-книга с разработкой идеи с нуля', price: 30000, anchor: 'books' },
   { name: 'Рассказ — имя Светланы Нильс на обложке', price: 25000, anchor: 'books' },
