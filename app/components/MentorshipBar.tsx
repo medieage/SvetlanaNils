@@ -6,6 +6,10 @@ import Icon from './Icon';
 export default function MentorshipBar() {
   const [individual, setIndividual] = useState(false);
   return <div className="mentorship-bar" data-individual={individual}>
+    <div className="mentorship-mobile-options" role="group" aria-label="Форматы наставничества">
+      <a href="#mentorship"><span>Наставничество</span><strong>35 000 <small>₽</small></strong><Icon name="arrow"/></a>
+      <a href="#individual-mentorship"><span>Индивидуально · 1 на 1</span><strong>55 000 <small>₽/мес</small></strong><Icon name="arrow"/></a>
+    </div>
     <div className="mentorship-bar-label"><Icon name="mentor"/><span>Наставничество<small>Два формата · доступна рассрочка</small></span></div>
     <div className="mentorship-bar-switch" role="group" aria-label="Формат наставничества">
       <span className="mentorship-bar-slider" aria-hidden="true"/>

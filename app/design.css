@@ -373,10 +373,30 @@ body { background-image: radial-gradient(ellipse at 0 15%, #8e704a08, transparen
 @keyframes mentorship-price-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 @media (min-width: 761px) and (max-width: 1050px) { .mentorship-bar-label { display: none; } }
 @media (max-width: 760px) {
-  .mentorship-bar { order: 3; flex: 1 0 100%; display: grid; grid-template-columns: 1fr auto; gap: 12px; padding: 14px; }
-  .mentorship-bar-label { grid-column: 1 / -1; font-size: .8125rem; }
-  .mentorship-bar-switch button { min-height: 40px; padding-inline: 8px; }
-  .mentorship-bar-link { gap: 7px; }
-  .mentorship-bar-price { min-width: 99px; }
+  .mentorship-bar { order: 3; flex: 1 0 100%; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; padding: 6px 9px 6px 6px; border-radius: 12px; }
+  .mentorship-bar-label { display: none; }
+  .mentorship-bar-switch { min-width: 0; padding: 3px; border: 0; border-radius: 8px; }
+  .mentorship-bar-slider { top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: 6px; }
+  .mentorship-bar-switch button { min-height: 38px; padding: 8px 5px; font-size: .6875rem; }
+  .mentorship-bar-link { gap: 6px; min-height: 44px; }
+  .mentorship-bar-price { min-width: 94px; font-size: .875rem; white-space: nowrap; }
+  .mentorship-bar-price small { font-size: .5625rem; }
+  .mentorship-bar-arrow { width: 26px; height: 26px; flex-shrink: 0; }
+  .mentorship-bar-arrow .icon { width: 13px; height: 13px; }
 }
 @media (prefers-reduced-motion: reduce) { .mentorship-bar-price { animation: none; } .mentorship-bar-slider { transition: none; } }
+
+.mentorship-mobile-options { display: none; }
+#individual-mentorship { scroll-margin-top: 24px; }
+@media (max-width: 760px) {
+  .mentorship-bar { display: block; padding: 0; border: 0; background: none; box-shadow: none; border-radius: 0; }
+  .mentorship-bar > .mentorship-bar-switch, .mentorship-bar > .mentorship-bar-link { display: none; }
+  .mentorship-mobile-options { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+  .mentorship-mobile-options a { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 8px; min-width: 0; min-height: 76px; padding: 13px 12px; border: 1px solid #cfb18129; border-radius: 10px; background: linear-gradient(125deg, #cfb18109, transparent); transition: border-color .2s, background .2s; }
+  .mentorship-mobile-options a:last-child { border-color: #cfb18150; background: linear-gradient(125deg, #cfb18116, #cfb18103); }
+  .mentorship-mobile-options a > span { color: var(--muted); font-size: .625rem; line-height: 1.4; white-space: nowrap; }
+  .mentorship-mobile-options strong { color: var(--gold); font-size: 1rem; font-weight: 500; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .mentorship-mobile-options small { font-size: .5625rem; font-weight: 400; }
+  .mentorship-mobile-options .icon { position: absolute; right: 10px; bottom: 14px; width: 12px; height: 12px; color: var(--gold); opacity: .6; }
+  .mentorship-mobile-options a:hover { border-color: var(--gold); background: #cfb18118; }
+}
