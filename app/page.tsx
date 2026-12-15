@@ -38,7 +38,7 @@ export default function Home() {
       <MentorshipBar />
       <button id="menu-toggle" className="menu-toggle" onClick={() => setMenu(!menu)} aria-expanded={menu} aria-controls="navigation">{menu ? 'Закрыть' : 'Меню'}<Icon name={menu ? 'close' : 'menu'}/></button>
       <nav aria-label="Основная навигация" id="navigation" className={menu ? 'open' : ''} onClick={() => setMenu(false)}>
-        <a href="#about">Обо мне</a><a href="#mentorship">Наставничество</a><a href="#books">Книги на заказ</a><span className="soon">Мои книги <small>Скоро</small></span><a href="#courses">Курсы</a><a href="#contacts"><Icon name="vk"/>Контакты</a><Contact className="mobile-consultation">Консультация · 2 500 ₽</Contact>
+        <a href="#about">Обо мне</a><a href="#mentorship">Наставничество</a><a href="#books">Книги на заказ</a><span className="soon">Мои книги <small>Скоро</small></span><a href="#courses">Курсы</a><a href="#contacts"><Icon name="vk"/>Контакты</a><a href="/login">Войти</a><Contact className="mobile-consultation">Консультация · 2 500 ₽</Contact>
       </nav>
     </header>
     <main>

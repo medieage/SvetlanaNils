@@ -8,6 +8,7 @@ import './typography.css';
 import './design.css';
 import './motion.css';
 import './library-backdrop.css';
+import './account.css';
 import LibraryBackdrop from './components/LibraryBackdrop';
 
 export const metadata = siteMetadata;
